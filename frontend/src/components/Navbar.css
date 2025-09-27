@@ -1,0 +1,54 @@
+/* Navbar styles */
+.navbar {
+  background-color: #333;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #48CFCB; /* Your preferred highlight color */
+}
+
+.nav-link:active {
+  color: #00a0a0; /* Slightly darker color for active state */
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Hide links for smaller screens */
+  }
+  
+  /* You can add a hamburger menu icon here for mobile responsiveness if needed */
+}

@@ -1,0 +1,98 @@
+/* CreateSession.css */
+
+.create-session {
+  max-width: 600px;
+  margin: 120px auto 40px;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fefefe;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.create-session h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.session-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.session-form label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.session-form input {
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.session-form input:focus {
+  border-color: #48CFCB;
+  box-shadow: 0 0 5px rgba(72, 207, 203, 0.4);
+}
+
+.session-form input[type="date"],
+.session-form input[type="time"] {
+  width: 100%;
+  max-width: 300px;
+}
+
+button {
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #48CFCB;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #3bb7b1;
+}
+
+.error {
+  color: #e53935;
+  font-size: 0.95rem;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.success {
+  color: #43a047;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .create-session {
+    margin: 100px 20px;
+    padding: 20px;
+  }
+
+  .session-form input,
+  .session-form input[type="date"],
+  .session-form input[type="time"] {
+    width: 100%;
+  }
+}

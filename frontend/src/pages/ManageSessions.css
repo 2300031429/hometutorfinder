@@ -1,0 +1,112 @@
+/* General Page Styling */
+.manage-sessions {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff; /* Light blue background */
+  min-height: 100vh;
+}
+
+.manage-sessions h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3498db; /* Blue heading */
+  font-size: 2rem;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  font-size: 16px;
+  text-align: left;
+  background-color: #ffffff; /* White table background */
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+  background-color: #3498db; /* Blue header background */
+  color: white;
+}
+
+thead th {
+  padding: 10px;
+  border: 1px solid #ddd;
+  font-weight: bold;
+  text-align: center;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9; /* Light gray for even rows */
+}
+
+tbody tr:hover {
+  background-color: #eaf6ff; /* Light blue on hover */
+}
+
+tbody td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+/* Status Column Styling */
+tbody td:nth-child(5) {
+  font-weight: bold;
+  color: #007bff; /* Blue for status */
+}
+
+tbody td:nth-child(5).booked {
+  color: #ff4d4d; /* Red for booked */
+}
+
+tbody td:nth-child(5).available {
+  color: #28a745; /* Green for available */
+}
+
+/* Error Message Styling */
+.error {
+  color: #ff4d4d;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+  background-color: #fdecea;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #f5c6cb;
+}
+
+/* Loading Message Styling */
+.loading {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-top: 20px;
+}
+
+/* Button Styling */
+.manage-sessions .action-button {
+  padding: 10px 15px;
+  background-color: #3498db; /* Blue button */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.manage-sessions .action-button:hover {
+  background-color: #2980b9; /* Darker blue on hover */
+}
+
+.manage-sessions .action-button:disabled {
+  background-color: #95a5a6; /* Gray for disabled button */
+  cursor: not-allowed;
+}
